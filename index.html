@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c0c10">
+<meta name="description" content="AVR AGENCY의 AI 그라비아 아이돌 화보집. 등불 아래의 벚꽃부터 한낮의 해변까지, 열두 장면과 디지털 브로마이드 시리즈를 만나보세요.">
+<meta property="og:title" content="AVR AGENCY — AI 그라비아 아이돌">
+<meta property="og:description" content="AI로 만든 가상 아이돌의 화보. 열두 장면의 화보 컬렉션과 Vol. 04–10 디지털 브로마이드, 18+ 스페셜.">
+<meta property="og:type" content="website">
+<title>AVR AGENCY — AI 그라비아 아이돌</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="home">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C9 18 2 14 2 8.4A5.4 5.4 0 0 1 12 5.6a5.4 5.4 0 0 1 10 2.8C22 14 15 18 12 21Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="star" viewBox="0 0 32 32"><path stroke="none" fill="currentColor" d="M16 0C17 12 20 15 32 16C20 17 17 20 16 32C15 20 12 17 0 16C12 15 15 12 16 0Z"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3" d="M8 5v14M16 5v14"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+</defs>
+</svg>
+<a class="skip" href="#collection">화보로 건너뛰기</a>
+<header>
+  <div class="wrap top">
+    <a class="logo" href="#home" aria-label="AVR AGENCY 홈"><span>AVR</span><i>AGENCY</i></a>
+    <nav aria-label="주 메뉴">
+      <a class="current" href="#home">홈</a>
+      <a href="#collection">화보 컬렉션</a>
+      <a href="#store">스토어</a>
+      <button class="about">소개</button>
+    </nav>
+    <button class="saved"><svg><use href="#heart"/></svg>보관함 <span>0</span></button>
+    <button class="mobile" aria-label="메뉴 열기" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+  </div>
+</header>
+<main>
+<section class="feature" aria-label="추천 화보" aria-roledescription="슬라이드 쇼">
+  <div class="photo"><img id="cover" alt="" fetchpriority="high" draggable="false"></div>
+  <div class="wrap spread">
+    <div class="story">
+      <div class="issue"><svg><use href="#star"/></svg> AI GRAVURE IDOL <span></span> VOL. 01</div>
+      <div aria-live="polite" aria-atomic="true">
+        <h1>Moonlit<br><em>Bloom</em></h1>
+        <p class="line">등불이 켜지자 밤벚꽃이 눈처럼 흩날렸다.</p>
+      </div>
+      <button class="read">화보 감상하기 <svg><use href="#arrow"/></svg></button>
+    </div>
+    <div class="controls">
+      <div class="switcher">
+        <button class="circle prev" aria-label="이전 표지"><svg><use href="#chev"/></svg></button>
+        <button class="circle next" aria-label="다음 표지"><svg><use href="#chev"/></svg></button>
+        <div class="counter"><b>01</b><span></span>04</div>
+      </div>
+      <div class="thumbs" aria-label="표지 선택"></div>
+    </div>
+  </div>
+</section>
+<section class="wrap archive" id="collection">
+  <div class="shelf">
+    <h2>화보 컬렉션 <sup>12</sup></h2>
+    <div class="filters" role="group" aria-label="화보 분류"></div>
+  </div>
+  <div class="grid"></div>
+  <div class="empty" hidden><svg><use href="#heart"/></svg><h3>아직 보관한 화보가 없어요.</h3><p>마음에 드는 사진의 하트를 눌러 이곳에 모아 보세요.</p><button class="browse">전체 화보 보기 <svg><use href="#arrow"/></svg></button></div>
+  <p class="hint" hidden>보관한 화보는 이 브라우저에만 기록됩니다.</p>
+</section>
+<section class="wrap store" id="store" aria-labelledby="store-title">
+  <div class="store-head">
+    <div class="issue"><svg><use href="#star"/></svg> STORE <span></span> OFFICIAL SHOPS</div>
+    <h2 id="store-title">스토어</h2>
+    <p>화보는 고해상도 디지털 브로마이드와 화보집으로 판매합니다. 단품·풀세트·무료 샘플까지, 공식 스토어에서 한눈에 만나 보세요.</p>
+  </div>
+  <div class="store-grid">
+    <a class="store-card" href="https://coopaking.gumroad.com" target="_blank" rel="noopener">
+      <span class="store-name">Gumroad <svg><use href="#arrow"/></svg></span>
+      <span class="store-desc">Kupa AI Art Collection · 단품 $1.50 · 풀세트 $7.99 · Edition 01 $7.99</span>
+    </a>
+    <a class="store-card" href="https://ko-fi.com/coopaking" target="_blank" rel="noopener">
+      <span class="store-name">Ko-fi <svg><use href="#arrow"/></svg></span>
+      <span class="store-desc">디지털 브로마이드 · Vol. 04–10 본편과 무료 샘플</span>
+    </a>
+    <a class="store-card" href="https://ctee.kr/place/kupa_ai_art" target="_blank" rel="noopener">
+      <span class="store-name">크티 <svg><use href="#arrow"/></svg></span>
+      <span class="store-desc">국내 결제 · 풀세트 ₩11,000 · 무료 샘플 ₩0</span>
+    </a>
+    <a class="store-card" href="https://kupa-ai-art.booth.pm" target="_blank" rel="noopener">
+      <span class="store-name">BOOTH <svg><use href="#arrow"/></svg></span>
+      <span class="store-desc">단품 ¥200 · 풀세트 ¥1,300 · 무료 샘플 ¥0</span>
+    </a>
+    <a class="store-card" href="https://www.postype.com/@kupa-ai-art" target="_blank" rel="noopener">
+      <span class="store-name">포스타입 <svg><use href="#arrow"/></svg></span>
+      <span class="store-desc">새 화보 소식과 무료 컷을 먼저 만나 보기</span>
+    </a>
+    <a class="store-card" href="https://coopaking.blogspot.com" target="_blank" rel="noopener">
+      <span class="store-name">블로그 <svg><use href="#arrow"/></svg></span>
+      <span class="store-desc">AI Art Collection — 화보 아카이브와 구매 안내</span>
+    </a>
+  </div>
+</section>
+</main>
+<footer class="wrap"><div><strong>AVR AGENCY</strong><p>이 화보집의 인물과 장면은 AI로 만든 가상 이미지입니다.</p></div><a href="#home">맨 위로 <svg><use href="#arrow"/></svg></a></footer>
+<dialog id="info" aria-labelledby="bio">
+  <div class="bio">
+    <button class="circle exit" aria-label="소개 닫기"><svg><use href="#cross"/></svg></button>
+    <div class="issue"><svg><use href="#star"/></svg> ABOUT</div>
+    <h2 id="bio">AVR AGENCY</h2>
+    <p>AVR AGENCY는 AI로 만든 가상 아이돌의 모습을 화보에 담습니다.</p>
+    <p>첫 번째 화보집은 등불 아래 흩날리는 벚꽃으로 시작합니다. 한낮의 바다, 가을 골목, 햇살이 드는 부엌까지, 열두 장면을 한 장씩 넘겨 보세요.</p>
+    <p>Vol. 04부터는 고해상도 디지털 브로마이드 시리즈로 이어집니다. 마음에 드는 화보를 열면 아래 구매 버튼에서 전체 화보와 무료 샘플을 바로 만날 수 있습니다.</p>
+    <button class="browse">화보 컬렉션 보기 <svg><use href="#arrow"/></svg></button>
+  </div>
+</dialog>
+<dialog id="age" aria-labelledby="age-title">
+  <div class="gate">
+    <button class="circle exit" aria-label="연령 확인 닫기"><svg><use href="#cross"/></svg></button>
+    <div class="issue"><svg><use href="#lock"/></svg> 18+ <span></span> AGE VERIFICATION</div>
+    <h2 id="age-title">성인 콘텐츠 안내</h2>
+    <p>이곳의 18+ 스페셜 컷은 성인을 위한 콘텐츠입니다. 만 19세 이상인 경우에만 열람할 수 있습니다.</p>
+    <p>「예, 만 19세 이상입니다」를 선택하시면 이 브라우저에서 이후 바로 열람할 수 있습니다.</p>
+    <div class="gate-actions">
+      <button class="gate-yes" id="age-yes">예, 만 19세 이상입니다</button>
+      <button class="gate-no" id="age-no">돌아가기</button>
+    </div>
+  </div>
+</dialog>
+<dialog id="viewer" aria-labelledby="name">
+  <div class="viewer">
+    <div class="tools">
+      <span class="count"></span>
+      <button class="auto" aria-label="자동 넘김 시작" title="자동 넘김"><svg><use href="#play"/></svg></button>
+      <button class="magnify" aria-label="확대" title="확대"><svg><use href="#zoom"/></svg></button>
+      <button class="like" aria-label="보관함에 추가"><svg><use href="#heart"/></svg></button>
+      <button class="exit" aria-label="닫기"><svg><use href="#cross"/></svg></button>
+    </div>
+    <div class="frame"><img alt="" draggable="false"></div>
+    <div class="shop" id="shop" hidden></div>
+    <div class="bottom">
+      <button class="circle prev" aria-label="이전 화보"><svg><use href="#chev"/></svg></button>
+      <div aria-live="polite"><h2 id="name"></h2><p class="detail"></p></div>
+      <button class="circle next" aria-label="다음 화보"><svg><use href="#chev"/></svg></button>
+    </div>
+  </div>
+</dialog>
+<div role="status" class="toast" hidden></div>
+<noscript><p style="padding:24px;text-align:center">이 사이트를 보려면 JavaScript를 허용해 주세요.</p></noscript>
+<script src="data/works.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
