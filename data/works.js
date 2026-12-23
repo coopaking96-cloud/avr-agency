@@ -152,6 +152,17 @@ window.AVR_DATA = {
         { "id": "kofi", "label": "Ko-fi", "url": "https://ko-fi.com/s/1f22c1397e", "price": "$0+" }
       ],
       "blog": { "label": "블로그에서 보기", "url": "https://coopaking.blogspot.com/2026/12/golden-meadow-glasses-ai-character.html" }
+    },
+    "vol11": {
+      "code": "VOL. 11",
+      "title": "Midnight Street & Soft Shadows",
+      "note": "단품 $1.50 · 풀세트 $5.99 (Gumroad)",
+      "main": [
+        { "id": "gumroad", "label": "Gumroad", "url": "https://coopaking.gumroad.com/l/vol-11-bromide", "price": "$1.50–$5.99" }
+      ],
+      "free": [
+        { "id": "gumroad", "label": "Gumroad", "url": "https://coopaking.gumroad.com/l/vol-11-free-sample", "price": "무료" }
+      ]
     }
   },
 
@@ -214,7 +225,21 @@ window.AVR_DATA = {
     { "id": "vol10-06", "kind": "plate", "series": "vol10", "group": 4, "plate": "06", "title": "Brown Jacket, Glasses — Office", "alt": "안경과 갈색 재킷 차림으로 앉아 있는 소녀", "line": "Vol. 10 · Plate 06 / 09 — 갈색 재킷과 안경, 사무실의 오후.", "src": "images/vol10-06-brown-jacket-glasses-office.webp" },
     { "id": "vol10-05", "kind": "plate", "series": "vol10", "group": 4, "plate": "05", "title": "Cherry Blossom Path, Love Letter", "alt": "벚꽃 길에서 작은 편지를 든 채 미소짓는 소녀", "line": "Vol. 10 · Plate 05 / 09 — 벚꽃 길 위에서 작은 편지를 들었다.", "src": "images/vol10-05-cherry-blossom-path-love-letter.webp" },
 
+    /* ── Vol. 11 「Midnight Street & Soft Shadows」 — 일반 공개 컷 3장 (01·06·09) ── */
+    { "id": "vol11", "kind": "series", "series": "vol11", "group": 4, "badge": "VOL. 11", "title": "Midnight Street & Soft Shadows", "category": "Vol. 11 · 디지털 브로마이드 9컷", "alt": "밤거리 가로등 아래, 짙은 회색 크롭 후디를 입고 선 은발 소녀", "src": "images/vol11-01-silver-crop-hoodie-night.webp", "plates": ["vol11-01", "vol11-06", "vol11-09"] },
+    { "id": "vol11-01", "kind": "plate", "series": "vol11", "group": 4, "plate": "01", "title": "Cropped Hoodie, Night Street", "alt": "밤거리 가로등 아래, 짙은 회색 크롭 후디를 입고 선 은발 소녀", "line": "Vol. 11 · Plate 01 / 09 — 밤거리 가로등 아래, 크롭 후디 차림으로 걸음을 멈췄다.", "src": "images/vol11-01-silver-crop-hoodie-night.webp" },
+    { "id": "vol11-06", "kind": "plate", "series": "vol11", "group": 4, "plate": "06", "title": "Black Hair, Sporty Tank", "alt": "흰 민소매 스포츠 탱크를 입은 흑발 소녀", "line": "Vol. 11 · Plate 06 / 09 — 흰 스포츠 탱크 차림, 소매 없는 어깨로 햇살을 받았다.", "src": "images/vol11-06-black-hair-sporty-tank.webp" },
+    { "id": "vol11-09", "kind": "plate", "series": "vol11", "group": 4, "plate": "09", "title": "Green Zip Hoodie, Garden", "alt": "초록색 집업 후디를 입고 정원의 흰 꽃 앞에 앉은 파란 머리 소녀", "line": "Vol. 11 · Plate 09 / 09 — 정원의 흰 꽃 앞에서 초록 집업 후디 지퍼를 여몄다.", "src": "images/vol11-09-blue-hair-green-zip-garden.webp" },
+
     /* ── 18+ 스페셜 (기본 '전체' 탭·표지 슬라이드에는 절대 노출되지 않음) ── */
-    { "id": "sp01", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Sheer Bodysuit", "category": "18+ 스페셜 · 성인 전용 컷", "alt": "누드톤 시스루 바디수트를 입은 18+ 스페셜 컷", "line": "18+ 스페셜 컷 · 만 19세 이상만 열람할 수 있습니다.", "src": "images/special-01.webp" }
+    { "id": "sp01", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Sheer Bodysuit", "category": "18+ 스페셜 · 성인 전용 컷", "alt": "누드톤 시스루 바디수트를 입은 18+ 스페셜 컷", "line": "18+ 스페셜 컷 · 만 19세 이상만 열람할 수 있습니다.", "src": "images/special-01.webp" },
+
+    /* ── Vol. 11 18+ 컷 6장 (02·03·04·05·07·08) — 18+ 스페셜 탭에서만 노출 ── */
+    { "id": "sp11-02", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Night Cherry Blossom, Slip Dress", "category": "18+ 스페셜 · Vol. 11 Plate 02", "alt": "밤 벚꽃 아래 검은 슬립 원피스를 입은 은발 소녀 (18+ 스페셜 컷)", "line": "Vol. 11 · Plate 02 / 09 — 밤벚꽃이 흩날리는 창가, 검은 슬립 원피스.", "src": "images/vol11-02-silver-night-cherry-slip.webp" },
+    { "id": "sp11-03", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Silver & Red, Rain Fantasy", "category": "18+ 스페셜 · Vol. 11 Plate 03", "alt": "은발과 붉은 머리칼, 빗속 판타지 코스튬 차림의 소녀 (18+ 스페셜 컷)", "line": "Vol. 11 · Plate 03 / 09 — 빗줄기 속, 붉은 실이 감긴 판타지 코스튬.", "src": "images/vol11-03-silver-red-rain-fantasy.webp" },
+    { "id": "sp11-04", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Sailor Collar, Pleated Skirt", "category": "18+ 스페셜 · Vol. 11 Plate 04", "alt": "세일러 칼라와 네이비 주름 스커트 차림의 뒷모습 (18+ 스페셜 컷)", "line": "Vol. 11 · Plate 04 / 09 — 햇살 드는 흰 벽 앞, 세일러복 주름 스커트의 뒷모습.", "src": "images/vol11-04-sailor-pleated-back.webp" },
+    { "id": "sp11-05", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Blonde Ponytail, Blue Bikini", "category": "18+ 스페셜 · Vol. 11 Plate 05", "alt": "노을 진 해변에서 파란 리본과 블루 비키니를 입은 금발 소녀 (18+ 스페셜 컷)", "line": "Vol. 11 · Plate 05 / 09 — 노을 지는 해변, 파란 리본과 블루 비키니.", "src": "images/vol11-05-blonde-blue-bikini-beach.webp" },
+    { "id": "sp11-07", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Silver & Red, Dark Fantasy", "category": "18+ 스페셜 · Vol. 11 Plate 07", "alt": "은발과 붉은 머리칼, 어두운 판타지 코스튬 차림의 소녀 (18+ 스페셜 컷)", "line": "Vol. 11 · Plate 07 / 09 — 어두운 배경, 흑과 적의 판타지 코스튬.", "src": "images/vol11-07-silver-red-dark-fantasy.webp" },
+    { "id": "sp11-08", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Purple Hair, Glasses — Lace", "category": "18+ 스페셜 · Vol. 11 Plate 08", "alt": "보랏빛 머리와 둥근 안경, 검은 레이스 차림으로 침대에 기댄 소녀 (18+ 스페셜 컷)", "line": "Vol. 11 · Plate 08 / 09 — 흰 리넨 위, 보랏빛 머리와 둥근 안경 그리고 검은 레이스.", "src": "images/vol11-08-purple-glasses-lace-bed.webp" }
   ]
 };
