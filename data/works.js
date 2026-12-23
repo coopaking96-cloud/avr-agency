@@ -156,12 +156,14 @@ window.AVR_DATA = {
     "vol11": {
       "code": "VOL. 11",
       "title": "Midnight Street & Soft Shadows",
-      "note": "단품 $1.50 · 풀세트 $5.99 (Gumroad)",
+      "note": "단품 $1.50 · 풀세트 $5.99 (Gumroad · Ko-fi)",
       "main": [
-        { "id": "gumroad", "label": "Gumroad", "url": "https://coopaking.gumroad.com/l/vol-11-bromide", "price": "$1.50–$5.99" }
+        { "id": "gumroad", "label": "Gumroad", "url": "https://coopaking.gumroad.com/l/vol-11-bromide", "price": "$1.50–$5.99" },
+        { "id": "kofi", "label": "Ko-fi", "url": "https://ko-fi.com/s/fa43dfb714", "price": "$1.50–$5.99" }
       ],
       "free": [
-        { "id": "gumroad", "label": "Gumroad", "url": "https://coopaking.gumroad.com/l/vol-11-free-sample", "price": "무료" }
+        { "id": "gumroad", "label": "Gumroad", "url": "https://coopaking.gumroad.com/l/vol-11-free-sample", "price": "무료" },
+        { "id": "kofi", "label": "Ko-fi", "url": "https://ko-fi.com/s/8bcf909719", "price": "$0+" }
       ]
     }
   },
