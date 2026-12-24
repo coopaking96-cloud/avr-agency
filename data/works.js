@@ -197,6 +197,24 @@ window.AVR_DATA = {
       ],
       "blog": { "label": "블로그에서 보기", "url": "https://coopaking.blogspot.com/2026/12/olive-window-summer-breeze-ai-character.html" }
     },
+    "vol14": {
+      "code": "VOL. 14",
+      "title": "Rainy Neon & Onsen Steam",
+      "note": "Gumroad · Ko-fi 스토어 · 디지털 브로마이드 단품 $1.50 · 세트 $7.99부터",
+      "main": [
+        { "id": "gumroad", "label": "Gumroad", "url": "https://coopaking.gumroad.com", "price": "$1.50–$7.99" },
+        { "id": "kofi", "label": "Ko-fi", "url": "https://ko-fi.com/coopaking", "price": "$1.50–$7.99" }
+      ]
+    },
+    "vol15": {
+      "code": "VOL. 15",
+      "title": "Sakura Cafe & Daily Glow",
+      "note": "Gumroad · Ko-fi 스토어 · 디지털 브로마이드 단품 $1.50 · 세트 $7.99부터",
+      "main": [
+        { "id": "gumroad", "label": "Gumroad", "url": "https://coopaking.gumroad.com", "price": "$1.50–$7.99" },
+        { "id": "kofi", "label": "Ko-fi", "url": "https://ko-fi.com/coopaking", "price": "$1.50–$7.99" }
+      ]
+    },
     "special-01": {
       "code": "18+ SPECIAL",
       "title": "18+ 스페셜 단독 컷",
@@ -284,6 +302,16 @@ window.AVR_DATA = {
     { "id": "vol13-06", "kind": "plate", "series": "vol13", "group": 4, "plate": "06", "title": "Blue Braid, Beige Cardigan", "alt": "하늘빛 땋은 머리에 베이지 카디건과 체크 스커트 차림으로 흰 침대에 기댄 소녀", "line": "Vol. 13 · Plate 06 / 09 — 흰 침대에 기대어, 하늘빛 땋은 머리와 베이지 카디건.", "src": "images/vol13-06-blue-braid-beige-cardigan.webp" },
     { "id": "vol13-07", "kind": "plate", "series": "vol13", "group": 4, "plate": "07", "title": "Blonde Ribbon, Sunny Bench", "alt": "금발에 연하늘 리본, 흰 민소매 상의와 크림색 스커트로 햇살 드는 벤치에 앉은 소녀", "line": "Vol. 13 · Plate 07 / 09 — 햇살 드는 나무 벤치, 금발과 연하늘 리본.", "src": "images/vol13-07-blonde-ribbon-bench.webp" },
 
+    /* ── Vol. 14 「Rainy Neon & Onsen Steam」 — 일반 공개 컷 1장 (08) ── */
+    { "id": "vol14", "kind": "series", "series": "vol14", "group": 4, "badge": "VOL. 14", "title": "Rainy Neon & Onsen Steam", "category": "Vol. 14 · 디지털 브로마이드 9컷", "alt": "비 오는 밤 네온 거리, 교복 블레이저 차림으로 컵을 들고 뒤돌아보는 소녀", "src": "images/vol14-08.webp", "plates": ["vol14-08"] },
+    { "id": "vol14-08", "kind": "plate", "series": "vol14", "group": 4, "plate": "08", "title": "Rain Night, Cinema Turn", "alt": "비 오는 밤 네온 거리, 교복 블레이저 차림으로 컵을 들고 뒤돌아보는 소녀", "line": "Vol. 14 · Plate 08 / 09 — 비에 젖은 네온 거리, 컵을 든 채 뒤돌아보았다.", "src": "images/vol14-08.webp" },
+
+    /* ── Vol. 15 「Sakura Cafe & Daily Glow」 — 일반 공개 컷 3장 (01·02·03) ── */
+    { "id": "vol15", "kind": "series", "series": "vol15", "group": 4, "badge": "VOL. 15", "title": "Sakura Cafe & Daily Glow", "category": "Vol. 15 · 디지털 브로마이드 9컷", "alt": "벚꽃 핀 카페 테라스에서 안경을 쓰고 흰 랩을 걸친 채 라떼 잔에 기대어 미소짓는 소녀", "src": "images/vol15-01.webp", "plates": ["vol15-01", "vol15-02", "vol15-03"] },
+    { "id": "vol15-01", "kind": "plate", "series": "vol15", "group": 4, "plate": "01", "title": "Sakura Cafe, Latte & Glasses", "alt": "벚꽃 핀 카페 테라스에서 안경을 쓰고 흰 랩을 걸친 채 라떼 잔에 기대어 미소짓는 소녀", "line": "Vol. 15 · Plate 01 / 09 — 벚꽃 흩날리는 카페, 라떼 한 잔과 둥근 안경.", "src": "images/vol15-01.webp" },
+    { "id": "vol15-02", "kind": "plate", "series": "vol15", "group": 4, "plate": "02", "title": "Camera Shop, Fisheye", "alt": "카메라숍에서 어안 렌즈로 셀피를 찍는 분홍 티셔츠와 청바지 차림의 소녀", "line": "Vol. 15 · Plate 02 / 09 — 카메라숍 통로, 어안 렌즈 속 환한 미소.", "src": "images/vol15-02.webp" },
+    { "id": "vol15-03", "kind": "plate", "series": "vol15", "group": 4, "plate": "03", "title": "Soccer Field, No. 16 & Towel", "alt": "축구장 잔디 위에서 등번호 16번 흰 유니폼 차림으로 수건을 목에 걸고 공을 안고 앉아 있는 소녀", "line": "Vol. 15 · Plate 03 / 09 — 경기 후 잔디 위, 16번 유니폼과 수건.", "src": "images/vol15-03.webp" },
+
     /* ── 18+ 스페셜 (기본 '전체' 탭·표지 슬라이드에는 절대 노출되지 않음) — 전부 유료 잠금(locked) · 블러 티저만 공개 ── */
     { "id": "sp01", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Sheer Bodysuit", "category": "18+ 스페셜 · 성인 전용 컷", "alt": "누드톤 시스루 바디수트를 입은 18+ 스페셜 컷", "line": "18+ 스페셜 컷 · 만 19세 이상만 열람할 수 있습니다.", "src": "images/teaser/special-01.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
 
@@ -310,6 +338,22 @@ window.AVR_DATA = {
     { "id": "sp13-03", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Navy Bikini, Sunset Beach", "category": "18+ 스페셜 · Vol. 13 Plate 03", "alt": "금발 단발에 네이비 비키니와 검은 초커를 하고 노을 진 해변에 선 소녀 (18+ 스페셜 컷)", "line": "Vol. 13 · Plate 03 / 09 — 노을 지는 해변, 네이비 비키니.", "src": "images/teaser/vol13-03-sunset-beach-navy-bikini.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "vol13" },
     { "id": "sp13-04", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Police Cap, Striped Bikini", "category": "18+ 스페셜 · Vol. 13 Plate 04", "alt": "경찰 모자와 줄무늬 비키니를 입고 야자수 해변에 선 긴 흑발 소녀 (18+ 스페셜 컷)", "line": "Vol. 13 · Plate 04 / 09 — 야자수 해변, 경찰 모자와 줄무늬 비키니.", "src": "images/teaser/vol13-04-police-cap-stripe-bikini.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "vol13" },
     { "id": "sp13-08", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Gothic Tattoo, Dark Wall", "category": "18+ 스페셜 · Vol. 13 Plate 08", "alt": "해골 포스터 벽 앞, 검은 땋은 머리에 고딕 타투 소매를 드러낸 뒷모습 (18+ 스페셜 컷)", "line": "Vol. 13 · Plate 08 / 09 — 해골 포스터 벽 앞, 고딕 타투를 드러낸 뒷모습.", "src": "images/teaser/vol13-08-gothic-tattoo-skull-back.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "vol13" },
-    { "id": "sp13-09", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Sakura Earrings, Blue Dress", "category": "18+ 스페셜 · Vol. 13 Plate 09", "alt": "은발에 벚꽃 귀걸이, 하늘색 드레스를 입고 초록 정원에 선 소녀 (18+ 스페셜 컷)", "line": "Vol. 13 · Plate 09 / 09 — 초록 정원, 은발과 벚꽃 귀걸이.", "src": "images/teaser/vol13-09-silver-sakura-blue-dress.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "vol13" }
+    { "id": "sp13-09", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Sakura Earrings, Blue Dress", "category": "18+ 스페셜 · Vol. 13 Plate 09", "alt": "은발에 벚꽃 귀걸이, 하늘색 드레스를 입고 초록 정원에 선 소녀 (18+ 스페셜 컷)", "line": "Vol. 13 · Plate 09 / 09 — 초록 정원, 은발과 벚꽃 귀걸이.", "src": "images/teaser/vol13-09-silver-sakura-blue-dress.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "vol13" },
+
+    /* ── Vol. 14 18+ 컷 8장 (01·02·03·04·05·06·07·09) · Vol. 15 18+ 컷 6장 (04·05·06·07·08·09) — 유료 잠금 · 블러 티저만 공개 ── */
+    { "id": "sp14-01", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Pink Hair, Onsen & Navy", "category": "18+ 스페셜 · Vol. 14 Plate 01", "alt": "분홍 머리의 소녀가 노천온천에서 네이비 수영복 차림으로 눈을 감고 있다 (18+ 스페셜 컷)", "line": "Vol. 14 · Plate 01 / 09 — 노천온천의 김 사이, 분홍 머리와 네이비 수영복.", "src": "images/teaser/vol14-01.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
+    { "id": "sp14-02", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "White Lace, Morning Bath", "category": "18+ 스페셜 · Vol. 14 Plate 02", "alt": "아침 빛 드는 욕조에서 흰 레이스 캐미솔을 입고 젖은 머리를 한 소녀 (18+ 스페셜 컷)", "line": "Vol. 14 · Plate 02 / 09 — 아침 햇살 드는 욕조, 흰 레이스와 젖은 머리칼.", "src": "images/teaser/vol14-02.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
+    { "id": "sp14-03", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Yellow Camisole, Window", "category": "18+ 스페셜 · Vol. 14 Plate 03", "alt": "창가에 기대어 노란 캐미솔 차림으로 뒤돌아보는 젖은 긴 머리의 소녀 (18+ 스페셜 컷)", "line": "Vol. 14 · Plate 03 / 09 — 창가의 오후, 노란 캐미솔과 젖은 긴 머리.", "src": "images/teaser/vol14-03.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
+    { "id": "sp14-04", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Rain School Shirt, Glasses", "category": "18+ 스페셜 · Vol. 14 Plate 04", "alt": "비 오는 밤 거리에서 안경을 쓰고 교복 셔츠와 체크 스커트 차림으로 서 있는 소녀 (18+ 스페셜 컷)", "line": "Vol. 14 · Plate 04 / 09 — 빗속 교복 차림, 안경 너머로 시선을 던졌다.", "src": "images/teaser/vol14-04.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
+    { "id": "sp14-05", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Rain Night Blazer, Look Up", "category": "18+ 스페셜 · Vol. 14 Plate 05", "alt": "비 내리는 네온 거리에서 검은 블레이저 교복을 입고 하늘을 올려다보는 소녀 (18+ 스페셜 컷)", "line": "Vol. 14 · Plate 05 / 09 — 네온이 번지는 밤비, 블레이저 차림으로 하늘을 올려다봤다.", "src": "images/teaser/vol14-05.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
+    { "id": "sp14-06", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Rain Night White Shirt", "category": "18+ 스페셜 · Vol. 14 Plate 06", "alt": "비 오는 네온 거리에서 흰 셔츠와 체크 넥타이 차림으로 하늘을 올려다보는 소녀 (18+ 스페셜 컷)", "line": "Vol. 14 · Plate 06 / 09 — 흰 셔츠에 젖은 넥타이, 빗줄기 속 올려다본 시선.", "src": "images/teaser/vol14-06.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
+    { "id": "sp14-07", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Rain Night Coffee Crouch", "category": "18+ 스페셜 · Vol. 14 Plate 07", "alt": "비 내리는 밤 거리에서 커피 잔을 들고 쪼그려 앉아 카메라를 바라보는 소녀 (18+ 스페셜 컷)", "line": "Vol. 14 · Plate 07 / 09 — 네온 불빛 아래 쪼그려 앉아 커피를 감쌌다.", "src": "images/teaser/vol14-07.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
+    { "id": "sp14-09", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Rain Night Side Look Up", "category": "18+ 스페셜 · Vol. 14 Plate 09", "alt": "빗속 네온 거리에서 흰 셔츠와 체크 스커트 차림으로 옆모습을 보이며 하늘을 올려다보는 소녀 (18+ 스페셜 컷)", "line": "Vol. 14 · Plate 09 / 09 — 밤비의 거리, 옆모습으로 하늘을 올려다봤다.", "src": "images/teaser/vol14-09.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
+    { "id": "sp15-04", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Cafe Apron, Bob & Glasses", "category": "18+ 스페셜 · Vol. 15 Plate 04", "alt": "카페 선반 앞에서 안경을 쓰고 멜트민트 카디건과 앞치마 차림으로 커피를 든 단발 소녀 (18+ 스페셜 컷)", "line": "Vol. 15 · Plate 04 / 09 — 카페 카운터, 앞치마와 둥근 안경.", "src": "images/teaser/vol15-04.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
+    { "id": "sp15-05", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Blonde Uniform, Mirror Selfie", "category": "18+ 스페셜 · Vol. 15 Plate 05", "alt": "금발에 안경, 베이지 블레이저 교복 차림으로 노란 휴대폰을 들고 거울 셀피를 찍는 소녀 (18+ 스페셜 컷)", "line": "Vol. 15 · Plate 05 / 09 — 거울 속 셀피, 금발과 베이지 교복.", "src": "images/teaser/vol15-05.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
+    { "id": "sp15-06", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Terrace Coffee, Glasses", "category": "18+ 스페셜 · Vol. 15 Plate 06", "alt": "도심이 보이는 테라스에서 흰 블라우스와 베이지 스커트 차림으로 테이블에 기대어 앉은 안경 소녀 (18+ 스페셜 컷)", "line": "Vol. 15 · Plate 06 / 09 — 도심이 보이는 테라스, 커피 한 잔의 오후.", "src": "images/teaser/vol15-06.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
+    { "id": "sp15-07", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Pink Apron, Long Glasses", "category": "18+ 스페셜 · Vol. 15 Plate 07", "alt": "긴 흑발에 안경, 흰 셔츠 위에 분홍 앞치마를 입고 나무 기둥에 기댄 소녀 (18+ 스페셜 컷)", "line": "Vol. 15 · Plate 07 / 09 — 긴 흑발과 분홍 앞치마, 문가에 기대어.", "src": "images/teaser/vol15-07.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
+    { "id": "sp15-08", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Black Gothic Bikini, Bed", "category": "18+ 스페셜 · Vol. 15 Plate 08", "alt": "검은 고딕 레이스 비키니 차림으로 침대 위에 앉아 카메라를 바라보는 흑발 소녀 (18+ 스페셜 컷)", "line": "Vol. 15 · Plate 08 / 09 — 검은 고딕 란제리, 침대 위의 시선.", "src": "images/teaser/vol15-08.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
+    { "id": "sp15-09", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Turquoise Sari, Window", "category": "18+ 스페셜 · Vol. 15 Plate 09", "alt": "청록빛 사리를 입고 전통 장신구를 단 채 창가에 앉아 있는 단발 소녀 (18+ 스페셜 컷)", "line": "Vol. 15 · Plate 09 / 09 — 창가의 청록빛 사리와 금빛 장신구.", "src": "images/teaser/vol15-09.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" }
   ]
 };
