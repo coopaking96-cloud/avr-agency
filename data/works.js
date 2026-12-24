@@ -164,7 +164,36 @@ window.AVR_DATA = {
       "free": [
         { "id": "gumroad", "label": "Gumroad", "url": "https://coopaking.gumroad.com/l/vol-11-free-sample", "price": "무료" },
         { "id": "kofi", "label": "Ko-fi", "url": "https://ko-fi.com/s/8bcf909719", "price": "$0+" }
-      ]
+      ],
+      "blog": { "label": "블로그에서 보기", "url": "https://coopaking.blogspot.com/2026/12/midnight-street-soft-shadows-ai.html" }
+    },
+    "vol12": {
+      "code": "VOL. 12",
+      "title": "Bunny Hood & Moonlit Costumes",
+      "note": "단품 $1.50 · 풀세트 $7.99 (Gumroad · Ko-fi)",
+      "main": [
+        { "id": "gumroad", "label": "Gumroad", "url": "https://coopaking.gumroad.com/l/vol-12-bromide", "price": "$1.50–$7.99" },
+        { "id": "kofi", "label": "Ko-fi", "url": "https://ko-fi.com/s/75bf5e7dad", "price": "$1.50–$7.99" }
+      ],
+      "free": [
+        { "id": "gumroad", "label": "Gumroad", "url": "https://coopaking.gumroad.com/l/vol-12-free-sample", "price": "무료" },
+        { "id": "kofi", "label": "Ko-fi", "url": "https://ko-fi.com/s/fa190d2810", "price": "$0+" }
+      ],
+      "blog": { "label": "블로그에서 보기", "url": "https://coopaking.blogspot.com/2026/12/bunny-hood-moonlit-costumes-ai.html" }
+    },
+    "vol13": {
+      "code": "VOL. 13",
+      "title": "Olive Window & Summer Breeze",
+      "note": "단품 $1.50 · 풀세트 $7.99 (Gumroad · Ko-fi)",
+      "main": [
+        { "id": "gumroad", "label": "Gumroad", "url": "https://coopaking.gumroad.com/l/vol-13-bromide", "price": "$1.50–$7.99" },
+        { "id": "kofi", "label": "Ko-fi", "url": "https://ko-fi.com/s/60d8edf15d", "price": "$1.50–$7.99" }
+      ],
+      "free": [
+        { "id": "gumroad", "label": "Gumroad", "url": "https://coopaking.gumroad.com/l/vol-13-free-sample", "price": "무료" },
+        { "id": "kofi", "label": "Ko-fi", "url": "https://ko-fi.com/s/97a93de800", "price": "$0+" }
+      ],
+      "blog": { "label": "블로그에서 보기", "url": "https://coopaking.blogspot.com/2026/12/olive-window-summer-breeze-ai-character.html" }
     }
   },
 
@@ -233,6 +262,17 @@ window.AVR_DATA = {
     { "id": "vol11-06", "kind": "plate", "series": "vol11", "group": 4, "plate": "06", "title": "Black Hair, Sporty Tank", "alt": "흰 민소매 스포츠 탱크를 입은 흑발 소녀", "line": "Vol. 11 · Plate 06 / 09 — 흰 스포츠 탱크 차림, 소매 없는 어깨로 햇살을 받았다.", "src": "images/vol11-06-black-hair-sporty-tank.webp" },
     { "id": "vol11-09", "kind": "plate", "series": "vol11", "group": 4, "plate": "09", "title": "Green Zip Hoodie, Garden", "alt": "초록색 집업 후디를 입고 정원의 흰 꽃 앞에 앉은 파란 머리 소녀", "line": "Vol. 11 · Plate 09 / 09 — 정원의 흰 꽃 앞에서 초록 집업 후디 지퍼를 여몄다.", "src": "images/vol11-09-blue-hair-green-zip-garden.webp" },
 
+    /* ── Vol. 12 「Bunny Hood & Moonlit Costumes」 — 일반 공개 컷 2장 (01·02) ── */
+    { "id": "vol12", "kind": "series", "series": "vol12", "group": 4, "badge": "VOL. 12", "title": "Bunny Hood & Moonlit Costumes", "category": "Vol. 12 · 디지털 브로마이드 9컷", "alt": "분홍 토끼 귀 후디를 쓴 파란 머리 소녀가 흰 침대 위에 엎드려 카메라를 바라본다", "src": "images/vol12-01-pink-bunny-hoodie-bed.webp", "plates": ["vol12-01", "vol12-02"] },
+    { "id": "vol12-01", "kind": "plate", "series": "vol12", "group": 4, "plate": "01", "title": "Pink Bunny Hoodie, Bed", "alt": "분홍 토끼 귀 후디를 쓴 파란 머리 소녀가 흰 침대 위에 엎드려 카메라를 바라본다", "line": "Vol. 12 · Plate 01 / 09 — 분홍 토끼 후드를 쓰고 흰 침대 위에 엎드렸다.", "src": "images/vol12-01-pink-bunny-hoodie-bed.webp" },
+    { "id": "vol12-02", "kind": "plate", "series": "vol12", "group": 4, "plate": "02", "title": "Silver Satin Pajamas, Window", "alt": "은발 단발에 은색 새틴 잠옷을 입고 햇살 드는 창가 침대에 앉은 소녀", "line": "Vol. 12 · Plate 02 / 09 — 햇살 드는 창가, 은색 새틴 잠옷 차림으로 침대에 앉았다.", "src": "images/vol12-02-silver-pajamas-window.webp" },
+
+    /* ── Vol. 13 「Olive Window & Summer Breeze」 — 일반 공개 컷 3장 (05·06·07) ── */
+    { "id": "vol13", "kind": "series", "series": "vol13", "group": 4, "badge": "VOL. 13", "title": "Olive Window & Summer Breeze", "category": "Vol. 13 · 디지털 브로마이드 9컷", "alt": "갈색 단발에 둥근 안경과 헤드폰, 올리브색 오프숄더 니트를 입고 나뭇결 블라인드 앞에 앉은 소녀", "src": "images/vol13-05-bob-glasses-olive-offshoulder.webp", "plates": ["vol13-05", "vol13-06", "vol13-07"] },
+    { "id": "vol13-05", "kind": "plate", "series": "vol13", "group": 4, "plate": "05", "title": "Olive Off-Shoulder, Window Blinds", "alt": "갈색 단발에 둥근 안경과 헤드폰, 올리브색 오프숄더 니트를 입고 나뭇결 블라인드 앞에 앉은 소녀", "line": "Vol. 13 · Plate 05 / 09 — 나뭇결 블라인드 사이로 따뜻한 햇살, 올리브색 오프숄더 니트.", "src": "images/vol13-05-bob-glasses-olive-offshoulder.webp" },
+    { "id": "vol13-06", "kind": "plate", "series": "vol13", "group": 4, "plate": "06", "title": "Blue Braid, Beige Cardigan", "alt": "하늘빛 땋은 머리에 베이지 카디건과 체크 스커트 차림으로 흰 침대에 기댄 소녀", "line": "Vol. 13 · Plate 06 / 09 — 흰 침대에 기대어, 하늘빛 땋은 머리와 베이지 카디건.", "src": "images/vol13-06-blue-braid-beige-cardigan.webp" },
+    { "id": "vol13-07", "kind": "plate", "series": "vol13", "group": 4, "plate": "07", "title": "Blonde Ribbon, Sunny Bench", "alt": "금발에 연하늘 리본, 흰 민소매 상의와 크림색 스커트로 햇살 드는 벤치에 앉은 소녀", "line": "Vol. 13 · Plate 07 / 09 — 햇살 드는 나무 벤치, 금발과 연하늘 리본.", "src": "images/vol13-07-blonde-ribbon-bench.webp" },
+
     /* ── 18+ 스페셜 (기본 '전체' 탭·표지 슬라이드에는 절대 노출되지 않음) ── */
     { "id": "sp01", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Sheer Bodysuit", "category": "18+ 스페셜 · 성인 전용 컷", "alt": "누드톤 시스루 바디수트를 입은 18+ 스페셜 컷", "line": "18+ 스페셜 컷 · 만 19세 이상만 열람할 수 있습니다.", "src": "images/special-01.webp" },
 
@@ -242,6 +282,23 @@ window.AVR_DATA = {
     { "id": "sp11-04", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Sailor Collar, Pleated Skirt", "category": "18+ 스페셜 · Vol. 11 Plate 04", "alt": "세일러 칼라와 네이비 주름 스커트 차림의 뒷모습 (18+ 스페셜 컷)", "line": "Vol. 11 · Plate 04 / 09 — 햇살 드는 흰 벽 앞, 세일러복 주름 스커트의 뒷모습.", "src": "images/vol11-04-sailor-pleated-back.webp" },
     { "id": "sp11-05", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Blonde Ponytail, Blue Bikini", "category": "18+ 스페셜 · Vol. 11 Plate 05", "alt": "노을 진 해변에서 파란 리본과 블루 비키니를 입은 금발 소녀 (18+ 스페셜 컷)", "line": "Vol. 11 · Plate 05 / 09 — 노을 지는 해변, 파란 리본과 블루 비키니.", "src": "images/vol11-05-blonde-blue-bikini-beach.webp" },
     { "id": "sp11-07", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Silver & Red, Dark Fantasy", "category": "18+ 스페셜 · Vol. 11 Plate 07", "alt": "은발과 붉은 머리칼, 어두운 판타지 코스튬 차림의 소녀 (18+ 스페셜 컷)", "line": "Vol. 11 · Plate 07 / 09 — 어두운 배경, 흑과 적의 판타지 코스튬.", "src": "images/vol11-07-silver-red-dark-fantasy.webp" },
-    { "id": "sp11-08", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Purple Hair, Glasses — Lace", "category": "18+ 스페셜 · Vol. 11 Plate 08", "alt": "보랏빛 머리와 둥근 안경, 검은 레이스 차림으로 침대에 기댄 소녀 (18+ 스페셜 컷)", "line": "Vol. 11 · Plate 08 / 09 — 흰 리넨 위, 보랏빛 머리와 둥근 안경 그리고 검은 레이스.", "src": "images/vol11-08-purple-glasses-lace-bed.webp" }
+    { "id": "sp11-08", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Purple Hair, Glasses — Lace", "category": "18+ 스페셜 · Vol. 11 Plate 08", "alt": "보랏빛 머리와 둥근 안경, 검은 레이스 차림으로 침대에 기댄 소녀 (18+ 스페셜 컷)", "line": "Vol. 11 · Plate 08 / 09 — 흰 리넨 위, 보랏빛 머리와 둥근 안경 그리고 검은 레이스.", "src": "images/vol11-08-purple-glasses-lace-bed.webp" },
+
+    /* ── Vol. 12 18+ 컷 7장 (03·04·05·06·07·08·09) — 18+ 스페셜 탭에서만 노출 ── */
+    { "id": "sp12-03", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Long Blonde, Backless Knit", "category": "18+ 스페셜 · Vol. 12 Plate 03", "alt": "긴 금발에 등이 트인 베이지 니트를 입고 창가에 선 소녀 (18+ 스페셜 컷)", "line": "Vol. 12 · Plate 03 / 09 — 창가에 선 긴 금발, 흘러내린 오프숄더 니트.", "src": "images/vol12-03-blonde-backless-knit-window.webp" },
+    { "id": "sp12-04", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Silver Twin Tails, Mint Kimono", "category": "18+ 스페셜 · Vol. 12 Plate 04", "alt": "은발 트윈테일에 민트빛 꽃무늬 기모노를 입고 흩날리는 꽃잎 속에 선 소녀 (18+ 스페셜 컷)", "line": "Vol. 12 · Plate 04 / 09 — 민트빛 꽃무늬 기모노 자락 위로 꽃잎이 흩날렸다.", "src": "images/vol12-04-mint-kimono-petals.webp" },
+    { "id": "sp12-05", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Lavender Twin Tails, Black Lace", "category": "18+ 스페셜 · Vol. 12 Plate 05", "alt": "라벤더색 트윈테일에 검은 레이스 원피스를 입고 뒤돌아선 소녀 (18+ 스페셜 컷)", "line": "Vol. 12 · Plate 05 / 09 — 흰 배경 앞, 라벤더 트윈테일과 검은 레이스.", "src": "images/vol12-05-lavender-twin-black-lace.webp" },
+    { "id": "sp12-06", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Ghost Hood, Red Moon", "category": "18+ 스페셜 · Vol. 12 Plate 06", "alt": "붉은 보름달 아래 유령 후드를 쓴 라일락빛 머리의 소녀 (18+ 스페셜 컷)", "line": "Vol. 12 · Plate 06 / 09 — 붉은 보름달 아래, 유령 후드의 할로윈 밤.", "src": "images/vol12-06-ghost-hood-red-moon.webp" },
+    { "id": "sp12-07", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Black Corset Dress, Night", "category": "18+ 스페셜 · Vol. 12 Plate 07", "alt": "어두운 밤, 검은 코르셋 드레스를 입고 팔짱을 낀 갈색 머리 소녀 (18+ 스페셜 컷)", "line": "Vol. 12 · Plate 07 / 09 — 보랏빛 밤, 검은 코르셋 드레스로 팔짱을 꼈다.", "src": "images/vol12-07-black-corset-dress-night.webp" },
+    { "id": "sp12-08", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Mummy Wrap, Pumpkins", "category": "18+ 스페셜 · Vol. 12 Plate 08", "alt": "호박등과 유령의 집 앞, 붕대로 감은 미라 분장을 한 소녀 (18+ 스페셜 컷)", "line": "Vol. 12 · Plate 08 / 09 — 호박등이 빛나는 밤, 미라 분장의 할로윈.", "src": "images/vol12-08-mummy-wrap-pumpkins.webp" },
+    { "id": "sp12-09", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Sakura Dress, Round Glasses", "category": "18+ 스페셜 · Vol. 12 Plate 09", "alt": "벚꽃 가지 아래 둥근 안경과 꽃무늬 할터넥 드레스를 한 갈색 단발 소녀 (18+ 스페셜 컷)", "line": "Vol. 12 · Plate 09 / 09 — 벚꽃 아래, 둥근 안경과 꽃무늬 드레스.", "src": "images/vol12-09-sakura-glasses-floral-dress.webp" },
+
+    /* ── Vol. 13 18+ 컷 6장 (01·02·03·04·08·09) — 18+ 스페셜 탭에서만 노출 ── */
+    { "id": "sp13-01", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Bunny Ears, Denim Shorts", "category": "18+ 스페셜 · Vol. 13 Plate 01", "alt": "분홍빛 머리에 토끼 귀 머리띠와 데님 반바지를 입고 파란 하늘 아래 선 소녀 (18+ 스페셜 컷)", "line": "Vol. 13 · Plate 01 / 09 — 파란 하늘 아래, 토끼 귀 머리띠와 데님 반바지.", "src": "images/vol13-01-bunny-ears-denim-shorts.webp" },
+    { "id": "sp13-02", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Blue Bob, White Camisole", "category": "18+ 스페셜 · Vol. 13 Plate 02", "alt": "파란색 짧은 머리에 흰 캐미솔을 입고 방 안에서 카메라를 가까이 바라보는 소녀 (18+ 스페셜 컷)", "line": "Vol. 13 · Plate 02 / 09 — 파란 단발, 흰 캐미솔 차림의 방 안 셀피.", "src": "images/vol13-02-blue-bob-white-camisole.webp" },
+    { "id": "sp13-03", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Navy Bikini, Sunset Beach", "category": "18+ 스페셜 · Vol. 13 Plate 03", "alt": "금발 단발에 네이비 비키니와 검은 초커를 하고 노을 진 해변에 선 소녀 (18+ 스페셜 컷)", "line": "Vol. 13 · Plate 03 / 09 — 노을 지는 해변, 네이비 비키니.", "src": "images/vol13-03-sunset-beach-navy-bikini.webp" },
+    { "id": "sp13-04", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Police Cap, Striped Bikini", "category": "18+ 스페셜 · Vol. 13 Plate 04", "alt": "경찰 모자와 줄무늬 비키니를 입고 야자수 해변에 선 긴 흑발 소녀 (18+ 스페셜 컷)", "line": "Vol. 13 · Plate 04 / 09 — 야자수 해변, 경찰 모자와 줄무늬 비키니.", "src": "images/vol13-04-police-cap-stripe-bikini.webp" },
+    { "id": "sp13-08", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Gothic Tattoo, Dark Wall", "category": "18+ 스페셜 · Vol. 13 Plate 08", "alt": "해골 포스터 벽 앞, 검은 땋은 머리에 고딕 타투 소매를 드러낸 뒷모습 (18+ 스페셜 컷)", "line": "Vol. 13 · Plate 08 / 09 — 해골 포스터 벽 앞, 고딕 타투를 드러낸 뒷모습.", "src": "images/vol13-08-gothic-tattoo-skull-back.webp" },
+    { "id": "sp13-09", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Sakura Earrings, Blue Dress", "category": "18+ 스페셜 · Vol. 13 Plate 09", "alt": "은발에 벚꽃 귀걸이, 하늘색 드레스를 입고 초록 정원에 선 소녀 (18+ 스페셜 컷)", "line": "Vol. 13 · Plate 09 / 09 — 초록 정원, 은발과 벚꽃 귀걸이.", "src": "images/vol13-09-silver-sakura-blue-dress.webp" }
   ]
 };
