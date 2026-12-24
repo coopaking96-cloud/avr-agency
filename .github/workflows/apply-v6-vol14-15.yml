@@ -1,0 +1,44 @@
+name: Apply v6 Vol 14-15
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download and verify payload
+        run: |
+          curl -fsSL --retry 3 -o /tmp/v6-payload.tar.gz "https://pomf2.lain.la/f/s9w3vyzk.tar.gz"
+          echo "5ef7a9c92470d9b053ed677f4c83cbac02c4f5dc1e179477715be5174ea594e8  /tmp/v6-payload.tar.gz" | sha256sum -c -
+          tar -xzf /tmp/v6-payload.tar.gz -C .
+
+      - name: Safety check - no 18+ originals in images/
+        run: |
+          for n in vol14-01 vol14-02 vol14-03 vol14-04 vol14-05 vol14-06 vol14-07 vol14-09 vol15-04 vol15-05 vol15-06 vol15-07 vol15-08 vol15-09; do
+            if [ -e "images/$n.webp" ]; then echo "ERROR: 18+ original present at images/$n.webp"; exit 1; fi
+            if [ ! -e "images/teaser/$n.webp" ]; then echo "ERROR: teaser missing images/teaser/$n.webp"; exit 1; fi
+          done
+          ls -l images/teaser/vol14-* images/teaser/vol15-*
+          sha256sum data/works.js index.html README.md images/vol14-08.webp images/vol15-01.webp images/vol15-02.webp images/vol15-03.webp images/teaser/vol14-*.webp images/teaser/vol15-*.webp
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Add Vol. 14 & Vol. 15 - public bromides (4) and locked 18+ teasers (14)"
+          git push
+
+      - name: Remove temporary workflow
+        run: |
+          git rm -q .github/workflows/apply-v6-vol14-15.yml
+          git commit -m "Remove temporary deploy workflow"
+          git push
