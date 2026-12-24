@@ -68,6 +68,13 @@
     <h2>화보 컬렉션 <sup>12</sup></h2>
     <div class="filters" role="group" aria-label="화보 분류"></div>
   </div>
+  <div class="lock-banner" id="lock-banner" hidden>
+    <div class="lock-icon"><svg><use href="#lock"/></svg></div>
+    <div class="lock-copy">
+      <strong>🔒 스페셜 화보 전용 — 결제 후 고화질 원본 열람</strong>
+      <p>공개 페이지에는 블러 미리보기만 표시되며, 원본 고화질 화보는 Gumroad·Ko-fi 결제 후 바로 열람·다운로드할 수 있습니다.</p>
+    </div>
+  </div>
   <div class="grid"></div>
   <div class="empty" hidden><svg><use href="#heart"/></svg><h3>아직 보관한 화보가 없어요.</h3><p>마음에 드는 사진의 하트를 눌러 이곳에 모아 보세요.</p><button class="browse">전체 화보 보기 <svg><use href="#arrow"/></svg></button></div>
   <p class="hint" hidden>보관한 화보는 이 브라우저에만 기록됩니다.</p>
@@ -115,6 +122,7 @@
     <p>AVR AGENCY는 AI로 만든 가상 아이돌의 모습을 화보에 담습니다.</p>
     <p>첫 번째 화보집은 등불 아래 흩날리는 벚꽃으로 시작합니다. 한낮의 바다, 가을 골목, 햇살이 드는 부엌까지, 열두 장면을 한 장씩 넘겨 보세요.</p>
     <p>Vol. 04부터는 고해상도 디지털 브로마이드 시리즈로 이어집니다. 마음에 드는 화보를 열면 아래 구매 버튼에서 전체 화보와 무료 샘플을 바로 만날 수 있습니다.</p>
+    <p>18+ 스페셜 컷은 공개 페이지에 블러 미리보기만 표시되며, Gumroad·Ko-fi에서 결제한 뒤 고화질 원본을 열람·다운로드할 수 있습니다.</p>
     <button class="browse">화보 컬렉션 보기 <svg><use href="#arrow"/></svg></button>
   </div>
 </dialog>
@@ -128,6 +136,28 @@
     <div class="gate-actions">
       <button class="gate-yes" id="age-yes">예, 만 19세 이상입니다</button>
       <button class="gate-no" id="age-no">돌아가기</button>
+    </div>
+  </div>
+</dialog>
+<dialog id="paywall" aria-labelledby="pay-title">
+  <div class="paywall">
+    <button class="circle exit" aria-label="결제 안내 닫기"><svg><use href="#cross"/></svg></button>
+    <div class="pay-media">
+      <img id="pay-img" alt="" draggable="false">
+      <span class="lock-veil" aria-hidden="true"><svg><use href="#lock"/></svg></span>
+    </div>
+    <div class="pay-body">
+      <div class="issue"><svg><use href="#lock"/></svg> 18+ SPECIAL <span></span> PAID GALLERY</div>
+      <h2 id="pay-title"></h2>
+      <p class="pay-series" id="pay-series"></p>
+      <div class="pay-price" id="pay-price"></div>
+      <p class="pay-note"><b>🔒 유료 화보 안내</b> — 공개 페이지에는 블러 미리보기만 표시됩니다. 결제하면 고화질 원본 화보를 바로 열람·다운로드할 수 있습니다.</p>
+      <p class="pay-note"><b>AI 생성 이미지</b> — 이 화보의 인물과 장면은 모두 AI로 만든 가상 이미지입니다.</p>
+      <div class="pay-actions">
+        <a class="pay-btn gumroad" id="pay-gumroad" target="_blank" rel="noopener">Gumroad에서 결제·다운로드</a>
+        <a class="pay-btn kofi" id="pay-kofi" target="_blank" rel="noopener">Ko-fi에서 결제·다운로드</a>
+        <button class="pay-close" id="pay-close" type="button">닫기</button>
+      </div>
     </div>
   </div>
 </dialog>

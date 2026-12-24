@@ -24,7 +24,8 @@
   const AGE_KEY = D.ageKey || 'avr.agency.age.verified';
 
   const viewer = $('#viewer'), info = $('#info'), frame = $('.frame'), grid = $('.grid'), feature = $('.feature');
-  const ageDialog = $('#age'), shopBox = $('#shop');
+  const ageDialog = $('#age'), shopBox = $('#shop'), paywall = $('#paywall'), lockBanner = $('#lock-banner');
+  const PAY_FALLBACK = { gumroad: 'https://coopaking.gumroad.com', kofi: 'https://ko-fi.com/coopaking' };
 
   let liked = new Set(), persistent = true;
   try {
@@ -164,14 +165,18 @@
     });
     $('.empty').hidden = !!visible.length;
     $('.hint').hidden = !savedOnly || !visible.length;
+    lockBanner.hidden = savedOnly || filter !== AGE;
     grid.replaceChildren();
 
     for (const w of visible) {
       const article = document.createElement('article');
       article.dataset.id = w.id;
+      const locked = !!w.locked;
+      if (locked) article.classList.add('locked');
       const badge = w.badge ? '<span class="badge">' + esc(w.badge) + '</span>' : '';
+      const lockBits = locked ? '<span class="lock-veil" aria-hidden="true"><svg><use href="#lock"/></svg></span><span class="lock-badge"><svg aria-hidden="true"><use href="#lock"/></svg>결제 후 열람</span>' : '';
       const category = w.category || groups[w.group];
-      article.innerHTML = '<button class="card"><span class="tile">' + badge + '<img loading="lazy" alt=""></span><span class="caption">' + esc(w.title) + icon('arrow') + '</span><span class="category">' + esc(category) + '</span></button><button class="heart">' + icon('heart') + '</button>';
+      article.innerHTML = '<button class="card' + (locked ? ' locked' : '') + '" aria-label="' + esc(w.title + (locked ? ' — 결제 후 열람' : '')) + '"><span class="tile">' + badge + '<img loading="lazy" alt="">' + lockBits + '</span><span class="caption">' + esc(w.title) + icon('arrow') + '</span><span class="category">' + esc(category) + '</span></button><button class="heart">' + icon('heart') + '</button>';
       const img = article.querySelector('img');
       img.src = w.src; img.alt = w.alt || '';
       article.querySelector('.card').onclick = () => openCard(w);
@@ -254,7 +259,35 @@
     if (queue.length < 2) return;
     at = (at + d + queue.length) % queue.length; show();
   }
+  /* ── 유료 잠금 스페셜 — 결제 안내 모달 ─────────────────── */
+  function payLinks(w) {
+    const s = stores[w.storeKey] || null;
+    const find = key => (s && (s.main || []).find(x => x.id === key)) || null;
+    const g = find('gumroad'), k = find('kofi');
+    return { store: s, gumroad: (g && g.url) || PAY_FALLBACK.gumroad, kofi: (k && k.url) || PAY_FALLBACK.kofi };
+  }
+  function openPaywall(w) {
+    const links = payLinks(w), s = links.store;
+    const img = $('#pay-img');
+    img.src = w.src; img.alt = w.alt || '';
+    $('#pay-title').textContent = w.title;
+    const series = s ? s.code + ' — ' + s.title : (w.category || '18+ 스페셜');
+    const detail = w.category && /Plate/.test(w.category) ? w.category.replace(/^18\+ 스페셜 · /, '') : '';
+    $('#pay-series').textContent = detail ? series + ' · ' + detail : series;
+    $('#pay-price').innerHTML = '<b>' + esc(w.priceLabel || '$1.50 – $7.99') + '</b><span>단품 $1.50 · 세트 할인</span>';
+    const g = $('#pay-gumroad'), k = $('#pay-kofi');
+    g.href = links.gumroad; g.setAttribute('aria-label', 'Gumroad\uc5d0\uc11c \uacb0\uc81c\u00b7\ub2e4\uc6b4\ub85c\ub4dc (\uc0c8 \ucc3d)');
+    k.href = links.kofi; k.setAttribute('aria-label', 'Ko-fi\uc5d0\uc11c \uacb0\uc81c\u00b7\ub2e4\uc6b4\ub85c\ub4dc (\uc0c8 \ucc3d)');
+    paywall.showModal();
+    $('#pay-close').focus({ preventScroll: true });
+  }
+  $('#pay-close').onclick = () => paywall.close();
+
   function openCard(w) {
+    if (w.locked) {
+      if (!ageVerified) { askAge(() => openPaywall(w)); return; }
+      openPaywall(w); return;
+    }
     if (w.kind === 'series') {
       const list = (w.plates || []).map(byId).filter(Boolean);
       if (list.length) openViewer(list[0].id, list);
@@ -281,7 +314,7 @@
   document.addEventListener('visibilitychange', () => { if (document.hidden) play(false); });
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') nav(false);
-    if (info.open || ageDialog.open || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (info.open || ageDialog.open || paywall.open || e.altKey || e.ctrlKey || e.metaKey) return;
     if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
       const d = e.key === 'ArrowLeft' ? -1 : 1;
       if (viewer.open && !frame.classList.contains('zoom')) { e.preventDefault(); step(d); }
