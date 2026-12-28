@@ -312,6 +312,13 @@ window.AVR_DATA = {
     { "id": "vol15-02", "kind": "plate", "series": "vol15", "group": 4, "plate": "02", "title": "Camera Shop, Fisheye", "alt": "카메라숍에서 어안 렌즈로 셀피를 찍는 분홍 티셔츠와 청바지 차림의 소녀", "line": "Vol. 15 · Plate 02 / 09 — 카메라숍 통로, 어안 렌즈 속 환한 미소.", "src": "images/vol15-02.webp" },
     { "id": "vol15-03", "kind": "plate", "series": "vol15", "group": 4, "plate": "03", "title": "Soccer Field, No. 16 & Towel", "alt": "축구장 잔디 위에서 등번호 16번 흰 유니폼 차림으로 수건을 목에 걸고 공을 안고 앉아 있는 소녀", "line": "Vol. 15 · Plate 03 / 09 — 경기 후 잔디 위, 16번 유니폼과 수건.", "src": "images/vol15-03.webp" },
 
+    /* ── NEW 신규 화보 「Hallway Pages & Harbor Lights」 — 2026-12-28 공개 안전 컷 4장 (전체 공개 · 잠금 없음) ── */
+    { "id": "new01", "kind": "series", "series": "new01", "group": 4, "badge": "NEW", "title": "Hallway Pages & Harbor Lights", "category": "NEW · 2026.12.28 공개 화보 4컷", "alt": "교실 복도 창가에서 둥근 안경과 네이비 가디건, 하늘색 스트라이프 셔츠 차림으로 초록 책을 안고 미소짓는 소녀", "src": "images/new01-01-hallway-glasses-book.webp", "plates": ["new01-01", "new01-02", "new01-03", "new01-04"] },
+    { "id": "new01-01", "kind": "plate", "series": "new01", "group": 4, "plate": "01", "title": "Hallway, Glasses & Book", "alt": "교실 복도 창가에서 둥근 안경과 네이비 가디건, 하늘색 스트라이프 셔츠 차림으로 초록 책을 안고 미소짓는 소녀", "line": "NEW · Plate 01 / 04 — 창가 복도, 안경 너머로 초록 책을 안고 미소지었다.", "src": "images/new01-01-hallway-glasses-book.webp" },
+    { "id": "new01-02", "kind": "plate", "series": "new01", "group": 4, "plate": "02", "title": "Harbor Night, Blue Turtleneck", "alt": "밤 항구 야경을 뒤로하고 하늘색 목폴라와 퍼 후드 코트 차림으로 팔짱을 낀 소녀", "line": "NEW · Plate 02 / 04 — 밤 항구의 불빛 아래, 하늘색 목폴라와 퍼 후드 코트.", "src": "images/new01-02-harbor-night-blue-turtleneck.webp" },
+    { "id": "new01-03", "kind": "plate", "series": "new01", "group": 4, "plate": "03", "title": "Studio, Red Tee & Yellow Ribbon", "alt": "흰 스튜디오 배경에서 둥근 안경과 레드 티셔츠, 옆으로 땋은 머리에 노란 리본을 단 소녀", "line": "NEW · Plate 03 / 04 — 하얀 스튜디오, 레드 티셔츠와 노란 리본의 대비.", "src": "images/new01-03-studio-red-tee-ribbon.webp" },
+    { "id": "new01-04", "kind": "plate", "series": "new01", "group": 4, "plate": "04", "title": "Burgundy Smile, Close-Up", "alt": "갈색 머리를 묶고 검은 리본을 단 채 버건디 긴팔 위로 두 손을 꽃받침처럼 대고 환히 미소짓는 클로즈업", "line": "NEW · Plate 04 / 04 — 탁자에 기대어 두 손으로 턱을 괴고 환하게 웃었다.", "src": "images/new01-04-burgundy-smile-closeup.webp" },
+
     /* ── 18+ 스페셜 (기본 '전체' 탭·표지 슬라이드에는 절대 노출되지 않음) — 전부 유료 잠금(locked) · 블러 티저만 공개 ── */
     { "id": "sp01", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Sheer Bodysuit", "category": "18+ 스페셜 · 성인 전용 컷", "alt": "누드톤 시스루 바디수트를 입은 18+ 스페셜 컷", "line": "18+ 스페셜 컷 · 만 19세 이상만 열람할 수 있습니다.", "src": "images/teaser/special-01.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
 
