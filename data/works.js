@@ -319,6 +319,11 @@ window.AVR_DATA = {
     { "id": "new01-03", "kind": "plate", "series": "new01", "group": 4, "plate": "03", "title": "Studio, Red Tee & Yellow Ribbon", "alt": "흰 스튜디오 배경에서 둥근 안경과 레드 티셔츠, 옆으로 땋은 머리에 노란 리본을 단 소녀", "line": "NEW · Plate 03 / 04 — 하얀 스튜디오, 레드 티셔츠와 노란 리본의 대비.", "src": "images/new01-03-studio-red-tee-ribbon.webp" },
     { "id": "new01-04", "kind": "plate", "series": "new01", "group": 4, "plate": "04", "title": "Burgundy Smile, Close-Up", "alt": "갈색 머리를 묶고 검은 리본을 단 채 버건디 긴팔 위로 두 손을 꽃받침처럼 대고 환히 미소짓는 클로즈업", "line": "NEW · Plate 04 / 04 — 탁자에 기대어 두 손으로 턱을 괴고 환하게 웃었다.", "src": "images/new01-04-burgundy-smile-closeup.webp" },
 
+    /* ── NEW 신규 화보 「Sunlit Knit & Studio Glasses」 — 2026-12-29 공개 안전 컷 2장 (전체 공개 · 잠금 없음) ── */
+    { "id": "new02", "kind": "series", "series": "new02", "group": 4, "badge": "NEW", "title": "Sunlit Knit & Studio Glasses", "category": "NEW · 2026.12.29 공개 화보 2컷", "alt": "햇살 드는 창가 카페에서 베이지 리브드 터틀넥 니트와 꽃 귀걸이, 청록 펜던트 목걸이 차림으로 미소짓는 소녀", "src": "images/new02-01-cafe-beige-turtleneck.webp", "plates": ["new02-01", "new02-02"] },
+    { "id": "new02-01", "kind": "plate", "series": "new02", "group": 4, "plate": "01", "title": "Sunlit Cafe, Beige Turtleneck", "alt": "햇살 드는 창가 카페에서 베이지 리브드 터틀넥 니트와 꽃 귀걸이, 청록 펜던트 목걸이 차림으로 미소짓는 소녀", "line": "NEW · Plate 01 / 02 — 햇살 드는 창가 카페, 베이지 터틀넥과 꽃 귀걸이.", "src": "images/new02-01-cafe-beige-turtleneck.webp" },
+    { "id": "new02-02", "kind": "plate", "series": "new02", "group": 4, "plate": "02", "title": "Studio, Glasses & Pink Sweat", "alt": "흰 스튜디오 배경에서 검은 단발과 둥근 안경, 더스티 핑크 맨투맨과 청바지 차림으로 토트백을 곁에 두고 앉아 있는 소녀", "line": "NEW · Plate 02 / 02 — 하얀 스튜디오, 둥근 안경과 더스티 핑크 맨투맨.", "src": "images/new02-02-studio-glasses-pink-sweat.webp" },
+
     /* ── 18+ 스페셜 (기본 '전체' 탭·표지 슬라이드에는 절대 노출되지 않음) — 전부 유료 잠금(locked) · 블러 티저만 공개 ── */
     { "id": "sp01", "kind": "special", "series": null, "group": 5, "badge": "18+", "title": "Sheer Bodysuit", "category": "18+ 스페셜 · 성인 전용 컷", "alt": "누드톤 시스루 바디수트를 입은 18+ 스페셜 컷", "line": "18+ 스페셜 컷 · 만 19세 이상만 열람할 수 있습니다.", "src": "images/teaser/special-01.webp", "locked": true, "priceLabel": "$1.50 – $7.99", "storeKey": "special-01" },
 
